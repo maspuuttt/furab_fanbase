@@ -1,0 +1,89 @@
+body {
+    background: linear-gradient(135deg, #3a0ca3, #7209b7, #b5179e);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+
+#furablover {
+    width: 40%;
+    margin: auto;
+}
+
+
+.form_box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    margin-top: 60px;
+    padding-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.form_title {
+    background: #240046;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 15px 15px 0 0;
+}
+
+
+.contentfurab {
+    padding: 20px;
+}
+
+.form_label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form_input {
+    width: 95%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 10px;
+    outline: 20px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+
+.bukticinta {
+    margin-top: 20px;
+    padding: 12px;
+    font-size: 15px;
+    font-style: italic;
+    font-family: poppins;
+    background: rgba(255,255,255,0.1);
+    border-left: 4px solid #c77dff;
+    border-radius: 8px;
+}
+
+
+.radio_group {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.submit_btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #c77dff;
+    border: none;
+    border-radius: 40px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit_btn:hover {
+    background: #8a40b5;
+}
